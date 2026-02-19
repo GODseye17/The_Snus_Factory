@@ -1,0 +1,233 @@
+export const products = [
+    {
+      id: 1,
+      name: "VOLT LIME",
+      slug: "volt-lime",
+      tagline: "Electric Citrus Shock",
+      description: "High-voltage citrus blast. Sharp acidity paired with a sweet finish. Best seller for summer markets and energy-focused demographics.",
+      strength: "12mg",
+      strengthRange: "4mg - 20mg",
+      tag: "CITRUS",
+      category: "fruity",
+      color: {
+        bg: "bg-lime-900/30",
+        accent: "text-lime-400",
+        glow: "rgba(200, 255, 0, 0.2)",
+      },
+      stats: {
+        sweet: 40,
+        cool: 20,
+        intense: 90,
+      },
+      moq: {
+        whiteLabel: 500,
+        custom: 5000,
+      },
+      formats: ["Slim", "Mini"],
+      featured: true,
+    },
+    {
+      id: 2,
+      name: "ARCTIC BLUE",
+      slug: "arctic-blue",
+      tagline: "Deep Zero Freeze",
+      description: "Pure menthol with a hint of peppermint. The gold standard for US markets. Clean, sharp, and refreshingly intense.",
+      strength: "16mg",
+      strengthRange: "6mg - 24mg",
+      tag: "MENTHOL",
+      category: "mint",
+      color: {
+        bg: "bg-blue-900/30",
+        accent: "text-cyan-400",
+        glow: "rgba(0, 229, 255, 0.2)",
+      },
+      stats: {
+        sweet: 10,
+        cool: 100,
+        intense: 80,
+      },
+      moq: {
+        whiteLabel: 500,
+        custom: 5000,
+      },
+      formats: ["Slim", "Mini", "Large"],
+      featured: true,
+    },
+    {
+      id: 3,
+      name: "MIDNIGHT BERRY",
+      slug: "midnight-berry",
+      tagline: "Dark Fruit Velvet",
+      description: "Forest berries with a creamy undertone. Popular in EU markets. Smooth, sophisticated, and subtly sweet.",
+      strength: "10mg",
+      strengthRange: "4mg - 16mg",
+      tag: "FRUIT",
+      category: "fruity",
+      color: {
+        bg: "bg-purple-900/30",
+        accent: "text-purple-400",
+        glow: "rgba(168, 85, 247, 0.2)",
+      },
+      stats: {
+        sweet: 80,
+        cool: 10,
+        intense: 50,
+      },
+      moq: {
+        whiteLabel: 500,
+        custom: 5000,
+      },
+      formats: ["Slim", "Mini"],
+      featured: false,
+    },
+    {
+      id: 4,
+      name: "SOLAR ORANGE",
+      slug: "solar-orange",
+      tagline: "Blood Orange Zest",
+      description: "Tangy, sharp, and sunny. Mediterranean-inspired flavor profile that stands out in any market.",
+      strength: "8mg",
+      strengthRange: "4mg - 14mg",
+      tag: "CITRUS",
+      category: "fruity",
+      color: {
+        bg: "bg-orange-900/30",
+        accent: "text-orange-400",
+        glow: "rgba(255, 77, 0, 0.2)",
+      },
+      stats: {
+        sweet: 60,
+        cool: 10,
+        intense: 60,
+      },
+      moq: {
+        whiteLabel: 500,
+        custom: 5000,
+      },
+      formats: ["Slim"],
+      featured: false,
+    },
+    {
+      id: 5,
+      name: "ZEN MINT",
+      slug: "zen-mint",
+      tagline: "Spearmint Calm",
+      description: "Smooth and sweet mint for all-day use. Lower intensity, maximum comfort. Perfect for new users.",
+      strength: "6mg",
+      strengthRange: "3mg - 10mg",
+      tag: "MINT",
+      category: "mint",
+      color: {
+        bg: "bg-teal-900/30",
+        accent: "text-teal-400",
+        glow: "rgba(45, 212, 191, 0.2)",
+      },
+      stats: {
+        sweet: 70,
+        cool: 50,
+        intense: 30,
+      },
+      moq: {
+        whiteLabel: 500,
+        custom: 5000,
+      },
+      formats: ["Slim", "Mini"],
+      featured: false,
+    },
+    {
+      id: 6,
+      name: "CARBON BLACK",
+      slug: "carbon-black",
+      tagline: "Licorice & Salmiak",
+      description: "Bold Nordic profile. Licorice with salty undertones. Built for Scandinavian markets.",
+      strength: "14mg",
+      strengthRange: "8mg - 22mg",
+      tag: "BOLD",
+      category: "bold",
+      color: {
+        bg: "bg-zinc-800/50",
+        accent: "text-zinc-100",
+        glow: "rgba(255, 255, 255, 0.1)",
+      },
+      stats: {
+        sweet: 20,
+        cool: 10,
+        intense: 85,
+      },
+      moq: {
+        whiteLabel: 500,
+        custom: 5000,
+      },
+      formats: ["Slim", "Large"],
+      featured: false,
+    },
+    {
+      id: 7,
+      name: "TROPICAL STORM",
+      slug: "tropical-storm",
+      tagline: "Mango Passion Blast",
+      description: "Exotic tropical fusion. Mango, passion fruit, and a hint of guava. Perfect for summer campaigns.",
+      strength: "10mg",
+      strengthRange: "4mg - 16mg",
+      tag: "FRUIT",
+      category: "fruity",
+      color: {
+        bg: "bg-yellow-900/30",
+        accent: "text-yellow-400",
+        glow: "rgba(250, 204, 21, 0.2)",
+      },
+      stats: {
+        sweet: 85,
+        cool: 5,
+        intense: 55,
+      },
+      moq: {
+        whiteLabel: 500,
+        custom: 5000,
+      },
+      formats: ["Slim", "Mini"],
+      featured: true,
+    },
+    {
+      id: 8,
+      name: "FROST BITE",
+      slug: "frost-bite",
+      tagline: "Extreme Ice",
+      description: "Maximum cooling intensity. For users who want the strongest menthol hit possible. Not for beginners.",
+      strength: "20mg",
+      strengthRange: "12mg - 30mg",
+      tag: "EXTREME",
+      category: "mint",
+      color: {
+        bg: "bg-sky-900/30",
+        accent: "text-sky-300",
+        glow: "rgba(125, 211, 252, 0.2)",
+      },
+      stats: {
+        sweet: 5,
+        cool: 100,
+        intense: 100,
+      },
+      moq: {
+        whiteLabel: 1000,
+        custom: 10000,
+      },
+      formats: ["Slim"],
+      featured: false,
+    },
+  ];
+  
+  export const categories = [
+    { id: 'all', name: 'All Formulations', count: products.length },
+    { id: 'mint', name: 'Mint Profiles', count: products.filter(p => p.category === 'mint').length },
+    { id: 'fruity', name: 'Fruity Profiles', count: products.filter(p => p.category === 'fruity').length },
+    { id: 'bold', name: 'Bold Profiles', count: products.filter(p => p.category === 'bold').length },
+  ];
+  
+  export const getProductBySlug = (slug) => products.find(p => p.slug === slug);
+  export const getProductById = (id) => products.find(p => p.id === id);
+  export const getFeaturedProducts = () => products.filter(p => p.featured);
+  export const getProductsByCategory = (category) => {
+    if (category === 'all') return products;
+    return products.filter(p => p.category === category);
+  };
